@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/annotated/*
+outputs/*.db
+outputs/*.mp4
+!outputs/annotated/.gitkeep
+*.egg-info/
+.pytest_cache/
+yolov8n.pt
+
+# macOS / editor / tooling junk
+.DS_Store
+.claude/

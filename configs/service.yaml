@@ -1,0 +1,14 @@
+# Service configuration for the road-sign detection inference service.
+# The service serves a SINGLE model — the best of the five trained models.
+# Switch model/framework by editing the fields below; no code changes needed.
+
+model_type: ultralytics        # "ultralytics" (YOLOv8n/m, RT-DETR) or "torchvision" (Faster R-CNN, RetinaNet)
+weights_path: models/best.pt   # path to the weights (relative to project root)
+model_name: yolov8n            # human-readable name, used in logs / responses
+version: "1.0"                 # model version
+input_size: 640                # inference image size (imgsz / min_size=max_size)
+conf_threshold: 0.25           # confidence threshold for showing detections
+classes: ["crosswalk", "speedlimit", "stop", "trafficlight"]
+
+db_path: outputs/history.db          # SQLite history database
+annotated_dir: outputs/annotated     # where annotated images/videos are saved

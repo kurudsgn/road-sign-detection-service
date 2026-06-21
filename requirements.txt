@@ -1,0 +1,25 @@
+# Core service
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.6
+python-multipart>=0.0.9
+PyYAML>=6.0
+
+# Image / video processing
+pillow>=10.0
+numpy>=1.26
+opencv-python-headless>=4.9
+
+# Web UI
+gradio>=4.0
+requests>=2.31
+
+# Model framework — Ultralytics pulls torch + torchvision, which also covers
+# the torchvision (Faster R-CNN / RetinaNet) code path.
+ultralytics>=8.1
+torch>=2.1
+torchvision>=0.16
+
+# Tests
+pytest>=8.0
+httpx>=0.27
